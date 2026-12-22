@@ -1,0 +1,5228 @@
+{
+ "profile": {
+  "weight": 95
+ },
+ "activeWorkout": null,
+ "history": [
+  {
+   "id": "w_imp8",
+   "title": "Грудь/Бицепс/Трицепс",
+   "date": "2026-12-21",
+   "startedAt": 1797854400000,
+   "setsCount": 18,
+   "tonnage": 5902,
+   "items": [
+    {
+     "exId": "ex_0",
+     "name": "Подтягивания",
+     "muscle": "Спина",
+     "type": "bodyweight",
+     "coeff": 1,
+     "sets": [
+      {
+       "weight": 0,
+       "reps": 8,
+       "coeff": 1,
+       "bw": 95
+      }
+     ]
+    },
+    {
+     "exId": "ex_12",
+     "name": "Жим штанги лежа",
+     "muscle": "Грудь",
+     "type": "weight",
+     "coeff": 1,
+     "sets": [
+      {
+       "weight": 50,
+       "reps": 10,
+       "coeff": 1,
+       "bw": 0
+      },
+      {
+       "weight": 60,
+       "reps": 6,
+       "coeff": 1,
+       "bw": 0
+      },
+      {
+       "weight": 70,
+       "reps": 6,
+       "coeff": 1,
+       "bw": 0
+      },
+      {
+       "weight": 80,
+       "reps": 1,
+       "coeff": 1,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_11",
+     "name": "Жим гантелей на наклонной скамье 30°",
+     "muscle": "Грудь",
+     "type": "weight",
+     "coeff": 2,
+     "sets": [
+      {
+       "weight": 25.0,
+       "reps": 6,
+       "coeff": 2,
+       "bw": 0
+      },
+      {
+       "weight": 22.5,
+       "reps": 8,
+       "coeff": 2,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_14",
+     "name": "Бабочка",
+     "muscle": "Грудь",
+     "type": "weight",
+     "coeff": 0.8,
+     "sets": [
+      {
+       "weight": 60,
+       "reps": 8,
+       "coeff": 0.8,
+       "bw": 0
+      },
+      {
+       "weight": 70,
+       "reps": 11,
+       "coeff": 0.8,
+       "bw": 0
+      },
+      {
+       "weight": 75,
+       "reps": 9,
+       "coeff": 0.8,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_23",
+     "name": "Сгибания с гантелями на наклонной скамье 60°",
+     "muscle": "Бицепс",
+     "type": "weight",
+     "coeff": 2,
+     "sets": [
+      {
+       "weight": 15,
+       "reps": 8,
+       "coeff": 2,
+       "bw": 0
+      },
+      {
+       "weight": 15,
+       "reps": 9,
+       "coeff": 2,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_28",
+     "name": "Разгибания из-за головы",
+     "muscle": "Трицепс",
+     "type": "weight",
+     "coeff": 1,
+     "sets": [
+      {
+       "weight": 22.5,
+       "reps": 10,
+       "coeff": 1,
+       "bw": 0
+      },
+      {
+       "weight": 25,
+       "reps": 6,
+       "coeff": 1,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_27",
+     "name": "Разгибания в блоке",
+     "muscle": "Трицепс",
+     "type": "weight",
+     "coeff": 0.85,
+     "sets": [
+      {
+       "weight": 30,
+       "reps": 8,
+       "coeff": 0.85,
+       "bw": 0
+      },
+      {
+       "weight": 20,
+       "reps": 8,
+       "coeff": 0.85,
+       "bw": 0
+      },
+      {
+       "weight": 25,
+       "reps": 12,
+       "coeff": 0.85,
+       "bw": 0
+      },
+      {
+       "weight": 15,
+       "reps": 8,
+       "coeff": 0.85,
+       "bw": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w_imp22",
+   "title": "Жим штанги",
+   "date": "2026-12-20",
+   "startedAt": 1797768000000,
+   "setsCount": 2,
+   "tonnage": 540,
+   "items": [
+    {
+     "exId": "ex_12",
+     "name": "Жим штанги лежа",
+     "muscle": "Грудь",
+     "type": "weight",
+     "coeff": 1,
+     "sets": [
+      {
+       "weight": 50,
+       "reps": 8,
+       "coeff": 1,
+       "bw": 0
+      },
+      {
+       "weight": 70,
+       "reps": 2,
+       "coeff": 1,
+       "bw": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w_imp7",
+   "title": "Верх",
+   "date": "2026-12-19",
+   "startedAt": 1797681600000,
+   "setsCount": 24,
+   "tonnage": 10881,
+   "items": [
+    {
+     "exId": "ex_0",
+     "name": "Подтягивания",
+     "muscle": "Спина",
+     "type": "bodyweight",
+     "coeff": 1,
+     "sets": [
+      {
+       "weight": 0,
+       "reps": 10,
+       "coeff": 1,
+       "bw": 95
+      },
+      {
+       "weight": 0,
+       "reps": 8,
+       "coeff": 1,
+       "bw": 95
+      },
+      {
+       "weight": 0,
+       "reps": 4,
+       "coeff": 1,
+       "bw": 95
+      }
+     ]
+    },
+    {
+     "exId": "ex_9",
+     "name": "Вертикальная тяга в хаммере",
+     "muscle": "Спина",
+     "type": "weight",
+     "coeff": 0.85,
+     "sets": [
+      {
+       "weight": 45,
+       "reps": 16,
+       "coeff": 0.85,
+       "bw": 0
+      },
+      {
+       "weight": 45,
+       "reps": 16,
+       "coeff": 0.85,
+       "bw": 0
+      },
+      {
+       "weight": 45,
+       "reps": 18,
+       "coeff": 0.85,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_10",
+     "name": "Горизонтальная тяга в хаммере",
+     "muscle": "Спина",
+     "type": "weight",
+     "coeff": 0.85,
+     "sets": [
+      {
+       "weight": 52,
+       "reps": 10,
+       "coeff": 0.85,
+       "bw": 0
+      },
+      {
+       "weight": 59,
+       "reps": 8,
+       "coeff": 0.85,
+       "bw": 0
+      },
+      {
+       "weight": 59,
+       "reps": 9,
+       "coeff": 0.85,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_11",
+     "name": "Жим гантелей на наклонной скамье 30°",
+     "muscle": "Грудь",
+     "type": "weight",
+     "coeff": 2,
+     "sets": [
+      {
+       "weight": 22.5,
+       "reps": 10,
+       "coeff": 2,
+       "bw": 0
+      },
+      {
+       "weight": 25.0,
+       "reps": 9,
+       "coeff": 2,
+       "bw": 0
+      },
+      {
+       "weight": 25.0,
+       "reps": 6,
+       "coeff": 2,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_14",
+     "name": "Бабочка",
+     "muscle": "Грудь",
+     "type": "weight",
+     "coeff": 0.8,
+     "sets": [
+      {
+       "weight": 55,
+       "reps": 12,
+       "coeff": 0.8,
+       "bw": 0
+      },
+      {
+       "weight": 60,
+       "reps": 10,
+       "coeff": 0.8,
+       "bw": 0
+      },
+      {
+       "weight": 65,
+       "reps": 10,
+       "coeff": 0.8,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_24",
+     "name": "Сгибания на скамье Скотта",
+     "muscle": "Бицепс",
+     "type": "weight",
+     "coeff": 1,
+     "sets": [
+      {
+       "weight": 40,
+       "reps": 13,
+       "coeff": 1,
+       "bw": 0
+      },
+      {
+       "weight": 45,
+       "reps": 8,
+       "coeff": 1,
+       "bw": 0
+      },
+      {
+       "weight": 60,
+       "reps": 5,
+       "coeff": 1,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_27",
+     "name": "Разгибания в блоке",
+     "muscle": "Трицепс",
+     "type": "weight",
+     "coeff": 0.85,
+     "sets": [
+      {
+       "weight": 30,
+       "reps": 12,
+       "coeff": 0.85,
+       "bw": 0
+      },
+      {
+       "weight": 30,
+       "reps": 10,
+       "coeff": 0.85,
+       "bw": 0
+      },
+      {
+       "weight": 25,
+       "reps": 10,
+       "coeff": 0.85,
+       "bw": 0
+      },
+      {
+       "weight": 15,
+       "reps": 8,
+       "coeff": 0.85,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_16",
+     "name": "Махи гантелями в стороны",
+     "muscle": "Плечи",
+     "type": "weight",
+     "coeff": 2,
+     "sets": [
+      {
+       "weight": 10,
+       "reps": 20,
+       "coeff": 2,
+       "bw": 0
+      },
+      {
+       "weight": 10,
+       "reps": 20,
+       "coeff": 2,
+       "bw": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w_imp21",
+   "title": "Жим штанги",
+   "date": "2026-12-13",
+   "startedAt": 1797163200000,
+   "setsCount": 4,
+   "tonnage": 1840,
+   "items": [
+    {
+     "exId": "ex_12",
+     "name": "Жим штанги лежа",
+     "muscle": "Грудь",
+     "type": "weight",
+     "coeff": 1,
+     "sets": [
+      {
+       "weight": 40,
+       "reps": 15,
+       "coeff": 1,
+       "bw": 0
+      },
+      {
+       "weight": 50,
+       "reps": 12,
+       "coeff": 1,
+       "bw": 0
+      },
+      {
+       "weight": 70,
+       "reps": 4,
+       "coeff": 1,
+       "bw": 0
+      },
+      {
+       "weight": 60,
+       "reps": 6,
+       "coeff": 1,
+       "bw": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w_imp6",
+   "title": "Верх",
+   "date": "2026-12-12",
+   "startedAt": 1797076800000,
+   "setsCount": 22,
+   "tonnage": 8212,
+   "items": [
+    {
+     "exId": "ex_0",
+     "name": "Подтягивания",
+     "muscle": "Спина",
+     "type": "bodyweight",
+     "coeff": 1,
+     "sets": [
+      {
+       "weight": 0,
+       "reps": 9,
+       "coeff": 1,
+       "bw": 95
+      },
+      {
+       "weight": 0,
+       "reps": 6,
+       "coeff": 1,
+       "bw": 95
+      }
+     ]
+    },
+    {
+     "exId": "ex_1",
+     "name": "Горизонтальная тяга (узкий)",
+     "muscle": "Спина",
+     "type": "weight",
+     "coeff": 1,
+     "sets": [
+      {
+       "weight": 52,
+       "reps": 13,
+       "coeff": 1,
+       "bw": 0
+      },
+      {
+       "weight": 65,
+       "reps": 12,
+       "coeff": 1,
+       "bw": 0
+      },
+      {
+       "weight": 65,
+       "reps": 6,
+       "coeff": 1,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_5",
+     "name": "Вертикальная тяга (средний)",
+     "muscle": "Спина",
+     "type": "weight",
+     "coeff": 1,
+     "sets": [
+      {
+       "weight": 59,
+       "reps": 10,
+       "coeff": 1,
+       "bw": 0
+      },
+      {
+       "weight": 59,
+       "reps": 10,
+       "coeff": 1,
+       "bw": 0
+      },
+      {
+       "weight": 59,
+       "reps": 9,
+       "coeff": 1,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_11",
+     "name": "Жим гантелей на наклонной скамье 30°",
+     "muscle": "Грудь",
+     "type": "weight",
+     "coeff": 2,
+     "sets": [
+      {
+       "weight": 22.5,
+       "reps": 9,
+       "coeff": 2,
+       "bw": 0
+      },
+      {
+       "weight": 25.0,
+       "reps": 7,
+       "coeff": 2,
+       "bw": 0
+      },
+      {
+       "weight": 25.0,
+       "reps": 5,
+       "coeff": 2,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_26",
+     "name": "Сгибания с W грифом",
+     "muscle": "Бицепс",
+     "type": "weight",
+     "coeff": 1,
+     "sets": [
+      {
+       "weight": 27,
+       "reps": 12,
+       "coeff": 1,
+       "bw": 0
+      },
+      {
+       "weight": 37,
+       "reps": 6,
+       "coeff": 1,
+       "bw": 0
+      },
+      {
+       "weight": 32,
+       "reps": 8,
+       "coeff": 1,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_27",
+     "name": "Разгибания в блоке",
+     "muscle": "Трицепс",
+     "type": "weight",
+     "coeff": 0.85,
+     "sets": [
+      {
+       "weight": 25,
+       "reps": 15,
+       "coeff": 0.85,
+       "bw": 0
+      },
+      {
+       "weight": 15,
+       "reps": 15,
+       "coeff": 0.85,
+       "bw": 0
+      },
+      {
+       "weight": 25,
+       "reps": 12,
+       "coeff": 0.85,
+       "bw": 0
+      },
+      {
+       "weight": 15,
+       "reps": 10,
+       "coeff": 0.85,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_22",
+     "name": "Сгибания с гантелями дроп-сет",
+     "muscle": "Бицепс",
+     "type": "weight",
+     "coeff": 2,
+     "sets": [
+      {
+       "weight": 20,
+       "reps": 5,
+       "coeff": 2,
+       "bw": 0
+      },
+      {
+       "weight": 17.5,
+       "reps": 3,
+       "coeff": 2,
+       "bw": 0
+      },
+      {
+       "weight": 12.5,
+       "reps": 5,
+       "coeff": 2,
+       "bw": 0
+      },
+      {
+       "weight": 10,
+       "reps": 5,
+       "coeff": 2,
+       "bw": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w_imp5",
+   "title": "Ноги/Плечи",
+   "date": "2026-12-10",
+   "startedAt": 1796904000000,
+   "setsCount": 20,
+   "tonnage": 10698,
+   "items": [
+    {
+     "exId": "ex_0",
+     "name": "Подтягивания",
+     "muscle": "Спина",
+     "type": "bodyweight",
+     "coeff": 1,
+     "sets": [
+      {
+       "weight": 0,
+       "reps": 10,
+       "coeff": 1,
+       "bw": 95
+      },
+      {
+       "weight": 0,
+       "reps": 7,
+       "coeff": 1,
+       "bw": 95
+      },
+      {
+       "weight": 0,
+       "reps": 5,
+       "coeff": 1,
+       "bw": 95
+      }
+     ]
+    },
+    {
+     "exId": "ex_31",
+     "name": "Присед в гакке",
+     "muscle": "Ноги",
+     "type": "weight",
+     "coeff": 0.75,
+     "sets": [
+      {
+       "weight": 40,
+       "reps": 12,
+       "coeff": 0.75,
+       "bw": 0
+      },
+      {
+       "weight": 60,
+       "reps": 10,
+       "coeff": 0.75,
+       "bw": 0
+      },
+      {
+       "weight": 50,
+       "reps": 11,
+       "coeff": 0.75,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_33",
+     "name": "Сгибания ног лежа",
+     "muscle": "Ноги",
+     "type": "weight",
+     "coeff": 0.85,
+     "sets": [
+      {
+       "weight": 41,
+       "reps": 10,
+       "coeff": 0.85,
+       "bw": 0
+      },
+      {
+       "weight": 46,
+       "reps": 8,
+       "coeff": 0.85,
+       "bw": 0
+      },
+      {
+       "weight": 41,
+       "reps": 6,
+       "coeff": 0.85,
+       "bw": 0
+      },
+      {
+       "weight": 32,
+       "reps": 1,
+       "coeff": 0.85,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_34",
+     "name": "Сгибания ног сидя",
+     "muscle": "Ноги",
+     "type": "weight",
+     "coeff": 0.85,
+     "sets": [
+      {
+       "weight": 46,
+       "reps": 13,
+       "coeff": 0.85,
+       "bw": 0
+      },
+      {
+       "weight": 52,
+       "reps": 15,
+       "coeff": 0.85,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_35",
+     "name": "Разгибания ног сидя",
+     "muscle": "Ноги",
+     "type": "weight",
+     "coeff": 0.85,
+     "sets": [
+      {
+       "weight": 91,
+       "reps": 15,
+       "coeff": 0.85,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_36",
+     "name": "Подъем на носки",
+     "muscle": "Ноги",
+     "type": "weight",
+     "coeff": 0.85,
+     "sets": [
+      {
+       "weight": 75,
+       "reps": 15,
+       "coeff": 0.85,
+       "bw": 0
+      },
+      {
+       "weight": 75,
+       "reps": 15,
+       "coeff": 0.85,
+       "bw": 0
+      },
+      {
+       "weight": 75,
+       "reps": 17,
+       "coeff": 0.85,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_19",
+     "name": "Жим гантелей сидя над головой",
+     "muscle": "Плечи",
+     "type": "weight",
+     "coeff": 2,
+     "sets": [
+      {
+       "weight": 15,
+       "reps": 11,
+       "coeff": 2,
+       "bw": 0
+      },
+      {
+       "weight": 17.5,
+       "reps": 6,
+       "coeff": 2,
+       "bw": 0
+      },
+      {
+       "weight": 17.5,
+       "reps": 8,
+       "coeff": 2,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_17",
+     "name": "Махи в стороны в блоке",
+     "muscle": "Плечи",
+     "type": "weight",
+     "coeff": 0.85,
+     "sets": [
+      {
+       "weight": 20,
+       "reps": 20,
+       "coeff": 0.85,
+       "bw": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w_imp4",
+   "title": "Спина/Плечи/Предплечья",
+   "date": "2026-12-09",
+   "startedAt": 1796817600000,
+   "setsCount": 21,
+   "tonnage": 9833,
+   "items": [
+    {
+     "exId": "ex_0",
+     "name": "Подтягивания",
+     "muscle": "Спина",
+     "type": "bodyweight",
+     "coeff": 1,
+     "sets": [
+      {
+       "weight": 0,
+       "reps": 7,
+       "coeff": 1,
+       "bw": 95
+      },
+      {
+       "weight": 0,
+       "reps": 6,
+       "coeff": 1,
+       "bw": 95
+      },
+      {
+       "weight": 0,
+       "reps": 6,
+       "coeff": 1,
+       "bw": 95
+      }
+     ]
+    },
+    {
+     "exId": "ex_1",
+     "name": "Горизонтальная тяга (узкий)",
+     "muscle": "Спина",
+     "type": "weight",
+     "coeff": 1,
+     "sets": [
+      {
+       "weight": 52,
+       "reps": 12,
+       "coeff": 1,
+       "bw": 0
+      },
+      {
+       "weight": 59,
+       "reps": 11,
+       "coeff": 1,
+       "bw": 0
+      },
+      {
+       "weight": 59,
+       "reps": 8,
+       "coeff": 1,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_4",
+     "name": "Вертикальная тяга (узкий)",
+     "muscle": "Спина",
+     "type": "weight",
+     "coeff": 1,
+     "sets": [
+      {
+       "weight": 52,
+       "reps": 12,
+       "coeff": 1,
+       "bw": 0
+      },
+      {
+       "weight": 59,
+       "reps": 9,
+       "coeff": 1,
+       "bw": 0
+      },
+      {
+       "weight": 59,
+       "reps": 8,
+       "coeff": 1,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_7",
+     "name": "Гиперэкстензия",
+     "muscle": "Спина",
+     "type": "weight",
+     "coeff": 1,
+     "sets": [
+      {
+       "weight": 15,
+       "reps": 17,
+       "coeff": 1,
+       "bw": 0
+      },
+      {
+       "weight": 15,
+       "reps": 14,
+       "coeff": 1,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_16",
+     "name": "Махи гантелями в стороны",
+     "muscle": "Плечи",
+     "type": "weight",
+     "coeff": 2,
+     "sets": [
+      {
+       "weight": 8,
+       "reps": 34,
+       "coeff": 2,
+       "bw": 0
+      },
+      {
+       "weight": 9,
+       "reps": 28,
+       "coeff": 2,
+       "bw": 0
+      },
+      {
+       "weight": 9,
+       "reps": 32,
+       "coeff": 2,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_17",
+     "name": "Махи в стороны в блоке",
+     "muscle": "Плечи",
+     "type": "weight",
+     "coeff": 0.85,
+     "sets": [
+      {
+       "weight": 10,
+       "reps": 22,
+       "coeff": 0.85,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_29",
+     "name": "Скручивания кисти со штангой (сидя)",
+     "muscle": "Предплечье",
+     "type": "weight",
+     "coeff": 1,
+     "sets": [
+      {
+       "weight": 35,
+       "reps": 12,
+       "coeff": 1,
+       "bw": 0
+      },
+      {
+       "weight": 35,
+       "reps": 11,
+       "coeff": 1,
+       "bw": 0
+      },
+      {
+       "weight": 35,
+       "reps": 9,
+       "coeff": 1,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_30",
+     "name": "Скручивания кисти со штангой (стоя)",
+     "muscle": "Предплечье",
+     "type": "weight",
+     "coeff": 1,
+     "sets": [
+      {
+       "weight": 35,
+       "reps": 12,
+       "coeff": 1,
+       "bw": 0
+      },
+      {
+       "weight": 35,
+       "reps": 12,
+       "coeff": 1,
+       "bw": 0
+      },
+      {
+       "weight": 35,
+       "reps": 12,
+       "coeff": 1,
+       "bw": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w_imp3",
+   "title": "Грудь/Бицепс/Трицепс",
+   "date": "2026-12-08",
+   "startedAt": 1796731200000,
+   "setsCount": 32,
+   "tonnage": 11492,
+   "items": [
+    {
+     "exId": "ex_0",
+     "name": "Подтягивания",
+     "muscle": "Спина",
+     "type": "bodyweight",
+     "coeff": 1,
+     "sets": [
+      {
+       "weight": 0,
+       "reps": 8,
+       "coeff": 1,
+       "bw": 95
+      },
+      {
+       "weight": 0,
+       "reps": 9,
+       "coeff": 1,
+       "bw": 95
+      },
+      {
+       "weight": 0,
+       "reps": 6,
+       "coeff": 1,
+       "bw": 95
+      }
+     ]
+    },
+    {
+     "exId": "ex_12",
+     "name": "Жим штанги лежа",
+     "muscle": "Грудь",
+     "type": "weight",
+     "coeff": 1,
+     "sets": [
+      {
+       "weight": 40,
+       "reps": 20,
+       "coeff": 1,
+       "bw": 0
+      },
+      {
+       "weight": 60,
+       "reps": 6,
+       "coeff": 1,
+       "bw": 0
+      },
+      {
+       "weight": 50,
+       "reps": 10,
+       "coeff": 1,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_11",
+     "name": "Жим гантелей на наклонной скамье 30°",
+     "muscle": "Грудь",
+     "type": "weight",
+     "coeff": 2,
+     "sets": [
+      {
+       "weight": 22.5,
+       "reps": 10,
+       "coeff": 2,
+       "bw": 0
+      },
+      {
+       "weight": 25.0,
+       "reps": 8,
+       "coeff": 2,
+       "bw": 0
+      },
+      {
+       "weight": 22.5,
+       "reps": 8,
+       "coeff": 2,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_14",
+     "name": "Бабочка",
+     "muscle": "Грудь",
+     "type": "weight",
+     "coeff": 0.8,
+     "sets": [
+      {
+       "weight": 59,
+       "reps": 6,
+       "coeff": 0.8,
+       "bw": 0
+      },
+      {
+       "weight": 54,
+       "reps": 8,
+       "coeff": 0.8,
+       "bw": 0
+      },
+      {
+       "weight": 54,
+       "reps": 10,
+       "coeff": 0.8,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_22",
+     "name": "Сгибания с гантелями дроп-сет",
+     "muscle": "Бицепс",
+     "type": "weight",
+     "coeff": 2,
+     "sets": [
+      {
+       "weight": 20,
+       "reps": 10,
+       "coeff": 2,
+       "bw": 0
+      },
+      {
+       "weight": 17.5,
+       "reps": 5,
+       "coeff": 2,
+       "bw": 0
+      },
+      {
+       "weight": 15,
+       "reps": 6,
+       "coeff": 2,
+       "bw": 0
+      },
+      {
+       "weight": 10,
+       "reps": 8,
+       "coeff": 2,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_28",
+     "name": "Разгибания из-за головы",
+     "muscle": "Трицепс",
+     "type": "weight",
+     "coeff": 1,
+     "sets": [
+      {
+       "weight": 22.5,
+       "reps": 12,
+       "coeff": 1,
+       "bw": 0
+      },
+      {
+       "weight": 22.5,
+       "reps": 11,
+       "coeff": 1,
+       "bw": 0
+      },
+      {
+       "weight": 22.5,
+       "reps": 12,
+       "coeff": 1,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_24",
+     "name": "Сгибания на скамье Скотта",
+     "muscle": "Бицепс",
+     "type": "weight",
+     "coeff": 1,
+     "sets": [
+      {
+       "weight": 22.5,
+       "reps": 20,
+       "coeff": 1,
+       "bw": 0
+      },
+      {
+       "weight": 22.5,
+       "reps": 20,
+       "coeff": 1,
+       "bw": 0
+      },
+      {
+       "weight": 20,
+       "reps": 20,
+       "coeff": 1,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_27",
+     "name": "Разгибания в блоке",
+     "muscle": "Трицепс",
+     "type": "weight",
+     "coeff": 0.85,
+     "sets": [
+      {
+       "weight": 25,
+       "reps": 15,
+       "coeff": 0.85,
+       "bw": 0
+      },
+      {
+       "weight": 25,
+       "reps": 15,
+       "coeff": 0.85,
+       "bw": 0
+      },
+      {
+       "weight": 25,
+       "reps": 12,
+       "coeff": 0.85,
+       "bw": 0
+      },
+      {
+       "weight": 15,
+       "reps": 15,
+       "coeff": 0.85,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_25",
+     "name": "Сгибания со штангой обратным хватом",
+     "muscle": "Бицепс",
+     "type": "weight",
+     "coeff": 1,
+     "sets": [
+      {
+       "weight": 15,
+       "reps": 15,
+       "coeff": 1,
+       "bw": 0
+      },
+      {
+       "weight": 15,
+       "reps": 20,
+       "coeff": 1,
+       "bw": 0
+      },
+      {
+       "weight": 17,
+       "reps": 15,
+       "coeff": 1,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_17",
+     "name": "Махи в стороны в блоке",
+     "muscle": "Плечи",
+     "type": "weight",
+     "coeff": 0.85,
+     "sets": [
+      {
+       "weight": 10,
+       "reps": 20,
+       "coeff": 0.85,
+       "bw": 0
+      },
+      {
+       "weight": 10,
+       "reps": 20,
+       "coeff": 0.85,
+       "bw": 0
+      },
+      {
+       "weight": 10,
+       "reps": 20,
+       "coeff": 0.85,
+       "bw": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w_imp2",
+   "title": "Верх",
+   "date": "2026-12-04",
+   "startedAt": 1796385600000,
+   "setsCount": 28,
+   "tonnage": 11217,
+   "items": [
+    {
+     "exId": "ex_0",
+     "name": "Подтягивания",
+     "muscle": "Спина",
+     "type": "bodyweight",
+     "coeff": 1,
+     "sets": [
+      {
+       "weight": 0,
+       "reps": 10,
+       "coeff": 1,
+       "bw": 95
+      },
+      {
+       "weight": 0,
+       "reps": 6,
+       "coeff": 1,
+       "bw": 95
+      }
+     ]
+    },
+    {
+     "exId": "ex_4",
+     "name": "Вертикальная тяга (узкий)",
+     "muscle": "Спина",
+     "type": "weight",
+     "coeff": 1,
+     "sets": [
+      {
+       "weight": 52,
+       "reps": 12,
+       "coeff": 1,
+       "bw": 0
+      },
+      {
+       "weight": 59,
+       "reps": 10,
+       "coeff": 1,
+       "bw": 0
+      },
+      {
+       "weight": 59,
+       "reps": 9,
+       "coeff": 1,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_12",
+     "name": "Жим штанги лежа",
+     "muscle": "Грудь",
+     "type": "weight",
+     "coeff": 1,
+     "sets": [
+      {
+       "weight": 40,
+       "reps": 20,
+       "coeff": 1,
+       "bw": 0
+      },
+      {
+       "weight": 40,
+       "reps": 13,
+       "coeff": 1,
+       "bw": 0
+      },
+      {
+       "weight": 60,
+       "reps": 6,
+       "coeff": 1,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_11",
+     "name": "Жим гантелей на наклонной скамье 30°",
+     "muscle": "Грудь",
+     "type": "weight",
+     "coeff": 2,
+     "sets": [
+      {
+       "weight": 20.0,
+       "reps": 6,
+       "coeff": 2,
+       "bw": 0
+      },
+      {
+       "weight": 20.0,
+       "reps": 10,
+       "coeff": 2,
+       "bw": 0
+      },
+      {
+       "weight": 22.5,
+       "reps": 8,
+       "coeff": 2,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_19",
+     "name": "Жим гантелей сидя над головой",
+     "muscle": "Плечи",
+     "type": "weight",
+     "coeff": 2,
+     "sets": [
+      {
+       "weight": 15.0,
+       "reps": 12,
+       "coeff": 2,
+       "bw": 0
+      },
+      {
+       "weight": 17.5,
+       "reps": 7,
+       "coeff": 2,
+       "bw": 0
+      },
+      {
+       "weight": 17.5,
+       "reps": 9,
+       "coeff": 2,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_23",
+     "name": "Сгибания с гантелями на наклонной скамье 60°",
+     "muscle": "Бицепс",
+     "type": "weight",
+     "coeff": 2,
+     "sets": [
+      {
+       "weight": 15,
+       "reps": 8,
+       "coeff": 2,
+       "bw": 0
+      },
+      {
+       "weight": 15,
+       "reps": 6,
+       "coeff": 2,
+       "bw": 0
+      },
+      {
+       "weight": 15,
+       "reps": 5,
+       "coeff": 2,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_27",
+     "name": "Разгибания в блоке",
+     "muscle": "Трицепс",
+     "type": "weight",
+     "coeff": 0.85,
+     "sets": [
+      {
+       "weight": 20,
+       "reps": 20,
+       "coeff": 0.85,
+       "bw": 0
+      },
+      {
+       "weight": 15,
+       "reps": 13,
+       "coeff": 0.85,
+       "bw": 0
+      },
+      {
+       "weight": 25,
+       "reps": 10,
+       "coeff": 0.85,
+       "bw": 0
+      },
+      {
+       "weight": 15,
+       "reps": 10,
+       "coeff": 0.85,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_24",
+     "name": "Сгибания на скамье Скотта",
+     "muscle": "Бицепс",
+     "type": "weight",
+     "coeff": 1,
+     "sets": [
+      {
+       "weight": 40,
+       "reps": 6,
+       "coeff": 1,
+       "bw": 0
+      },
+      {
+       "weight": 40,
+       "reps": 6,
+       "coeff": 1,
+       "bw": 0
+      },
+      {
+       "weight": 20,
+       "reps": 14,
+       "coeff": 1,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_10",
+     "name": "Горизонтальная тяга в хаммере",
+     "muscle": "Спина",
+     "type": "weight",
+     "coeff": 0.85,
+     "sets": [
+      {
+       "weight": 45,
+       "reps": 24,
+       "coeff": 0.85,
+       "bw": 0
+      },
+      {
+       "weight": 45,
+       "reps": 24,
+       "coeff": 0.85,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_17",
+     "name": "Махи в стороны в блоке",
+     "muscle": "Плечи",
+     "type": "weight",
+     "coeff": 0.85,
+     "sets": [
+      {
+       "weight": 10,
+       "reps": 20,
+       "coeff": 0.85,
+       "bw": 0
+      },
+      {
+       "weight": 10,
+       "reps": 20,
+       "coeff": 0.85,
+       "bw": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w_imp1",
+   "title": "Спина/Плечи/Предплечья",
+   "date": "2026-12-01",
+   "startedAt": 1796126400000,
+   "setsCount": 24,
+   "tonnage": 11317,
+   "items": [
+    {
+     "exId": "ex_0",
+     "name": "Подтягивания",
+     "muscle": "Спина",
+     "type": "bodyweight",
+     "coeff": 1,
+     "sets": [
+      {
+       "weight": 0,
+       "reps": 9,
+       "coeff": 1,
+       "bw": 95
+      },
+      {
+       "weight": 0,
+       "reps": 5,
+       "coeff": 1,
+       "bw": 95
+      }
+     ]
+    },
+    {
+     "exId": "ex_1",
+     "name": "Горизонтальная тяга (узкий)",
+     "muscle": "Спина",
+     "type": "weight",
+     "coeff": 1,
+     "sets": [
+      {
+       "weight": 59,
+       "reps": 12,
+       "coeff": 1,
+       "bw": 0
+      },
+      {
+       "weight": 59,
+       "reps": 12,
+       "coeff": 1,
+       "bw": 0
+      },
+      {
+       "weight": 59,
+       "reps": 13,
+       "coeff": 1,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_4",
+     "name": "Вертикальная тяга (узкий)",
+     "muscle": "Спина",
+     "type": "weight",
+     "coeff": 1,
+     "sets": [
+      {
+       "weight": 59,
+       "reps": 12,
+       "coeff": 1,
+       "bw": 0
+      },
+      {
+       "weight": 65,
+       "reps": 8,
+       "coeff": 1,
+       "bw": 0
+      },
+      {
+       "weight": 35,
+       "reps": 16,
+       "coeff": 1,
+       "bw": 0
+      },
+      {
+       "weight": 45,
+       "reps": 16,
+       "coeff": 1,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_5",
+     "name": "Вертикальная тяга (средний)",
+     "muscle": "Спина",
+     "type": "weight",
+     "coeff": 1,
+     "sets": [
+      {
+       "weight": 59,
+       "reps": 10,
+       "coeff": 1,
+       "bw": 0
+      },
+      {
+       "weight": 65,
+       "reps": 9,
+       "coeff": 1,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_7",
+     "name": "Гиперэкстензия",
+     "muscle": "Спина",
+     "type": "weight",
+     "coeff": 1,
+     "sets": [
+      {
+       "weight": 15,
+       "reps": 10,
+       "coeff": 1,
+       "bw": 0
+      },
+      {
+       "weight": 15,
+       "reps": 16,
+       "coeff": 1,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_16",
+     "name": "Махи гантелями в стороны",
+     "muscle": "Плечи",
+     "type": "weight",
+     "coeff": 2,
+     "sets": [
+      {
+       "weight": 7,
+       "reps": 32,
+       "coeff": 2,
+       "bw": 0
+      },
+      {
+       "weight": 7,
+       "reps": 30,
+       "coeff": 2,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_17",
+     "name": "Махи в стороны в блоке",
+     "muscle": "Плечи",
+     "type": "weight",
+     "coeff": 0.85,
+     "sets": [
+      {
+       "weight": 10,
+       "reps": 16,
+       "coeff": 0.85,
+       "bw": 0
+      },
+      {
+       "weight": 10,
+       "reps": 22,
+       "coeff": 0.85,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_29",
+     "name": "Скручивания кисти со штангой (сидя)",
+     "muscle": "Предплечье",
+     "type": "weight",
+     "coeff": 1,
+     "sets": [
+      {
+       "weight": 35,
+       "reps": 12,
+       "coeff": 1,
+       "bw": 0
+      },
+      {
+       "weight": 35,
+       "reps": 10,
+       "coeff": 1,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_30",
+     "name": "Скручивания кисти со штангой (стоя)",
+     "muscle": "Предплечье",
+     "type": "weight",
+     "coeff": 1,
+     "sets": [
+      {
+       "weight": 35,
+       "reps": 12,
+       "coeff": 1,
+       "bw": 0
+      },
+      {
+       "weight": 35,
+       "reps": 10,
+       "coeff": 1,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_12",
+     "name": "Жим штанги лежа",
+     "muscle": "Грудь",
+     "type": "weight",
+     "coeff": 1,
+     "sets": [
+      {
+       "weight": 40,
+       "reps": 12,
+       "coeff": 1,
+       "bw": 0
+      },
+      {
+       "weight": 60,
+       "reps": 6,
+       "coeff": 1,
+       "bw": 0
+      },
+      {
+       "weight": 80,
+       "reps": 2,
+       "coeff": 1,
+       "bw": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w_imp0",
+   "title": "Грудь/Бицепс/Трицепс",
+   "date": "2026-11-30",
+   "startedAt": 1796040000000,
+   "setsCount": 30,
+   "tonnage": 9811,
+   "items": [
+    {
+     "exId": "ex_0",
+     "name": "Подтягивания",
+     "muscle": "Спина",
+     "type": "bodyweight",
+     "coeff": 1,
+     "sets": [
+      {
+       "weight": 0,
+       "reps": 7,
+       "coeff": 1,
+       "bw": 95
+      },
+      {
+       "weight": 0,
+       "reps": 7,
+       "coeff": 1,
+       "bw": 95
+      },
+      {
+       "weight": 0,
+       "reps": 5,
+       "coeff": 1,
+       "bw": 95
+      }
+     ]
+    },
+    {
+     "exId": "ex_12",
+     "name": "Жим штанги лежа",
+     "muscle": "Грудь",
+     "type": "weight",
+     "coeff": 1,
+     "sets": [
+      {
+       "weight": 40,
+       "reps": 12,
+       "coeff": 1,
+       "bw": 0
+      },
+      {
+       "weight": 60,
+       "reps": 8,
+       "coeff": 1,
+       "bw": 0
+      },
+      {
+       "weight": 70,
+       "reps": 4,
+       "coeff": 1,
+       "bw": 0
+      },
+      {
+       "weight": 75,
+       "reps": 3,
+       "coeff": 1,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_11",
+     "name": "Жим гантелей на наклонной скамье 30°",
+     "muscle": "Грудь",
+     "type": "weight",
+     "coeff": 2,
+     "sets": [
+      {
+       "weight": 25.0,
+       "reps": 7,
+       "coeff": 2,
+       "bw": 0
+      },
+      {
+       "weight": 22.5,
+       "reps": 9,
+       "coeff": 2,
+       "bw": 0
+      },
+      {
+       "weight": 22.5,
+       "reps": 7,
+       "coeff": 2,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_14",
+     "name": "Бабочка",
+     "muscle": "Грудь",
+     "type": "weight",
+     "coeff": 0.8,
+     "sets": [
+      {
+       "weight": 55,
+       "reps": 10,
+       "coeff": 0.8,
+       "bw": 0
+      },
+      {
+       "weight": 65,
+       "reps": 7,
+       "coeff": 0.8,
+       "bw": 0
+      },
+      {
+       "weight": 60,
+       "reps": 7,
+       "coeff": 0.8,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_22",
+     "name": "Сгибания с гантелями дроп-сет",
+     "muscle": "Бицепс",
+     "type": "weight",
+     "coeff": 2,
+     "sets": [
+      {
+       "weight": 20,
+       "reps": 10,
+       "coeff": 2,
+       "bw": 0
+      },
+      {
+       "weight": 17.5,
+       "reps": 5,
+       "coeff": 2,
+       "bw": 0
+      },
+      {
+       "weight": 15,
+       "reps": 6,
+       "coeff": 2,
+       "bw": 0
+      },
+      {
+       "weight": 10,
+       "reps": 7,
+       "coeff": 2,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_28",
+     "name": "Разгибания из-за головы",
+     "muscle": "Трицепс",
+     "type": "weight",
+     "coeff": 1,
+     "sets": [
+      {
+       "weight": 22.5,
+       "reps": 11,
+       "coeff": 1,
+       "bw": 0
+      },
+      {
+       "weight": 22.5,
+       "reps": 10,
+       "coeff": 1,
+       "bw": 0
+      },
+      {
+       "weight": 22.5,
+       "reps": 16,
+       "coeff": 1,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_26",
+     "name": "Сгибания с W грифом",
+     "muscle": "Бицепс",
+     "type": "weight",
+     "coeff": 1,
+     "sets": [
+      {
+       "weight": 27,
+       "reps": 11,
+       "coeff": 1,
+       "bw": 0
+      },
+      {
+       "weight": 32,
+       "reps": 9,
+       "coeff": 1,
+       "bw": 0
+      },
+      {
+       "weight": 32,
+       "reps": 14,
+       "coeff": 1,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_27",
+     "name": "Разгибания в блоке",
+     "muscle": "Трицепс",
+     "type": "weight",
+     "coeff": 0.85,
+     "sets": [
+      {
+       "weight": 20,
+       "reps": 12,
+       "coeff": 0.85,
+       "bw": 0
+      },
+      {
+       "weight": 20,
+       "reps": 12,
+       "coeff": 0.85,
+       "bw": 0
+      },
+      {
+       "weight": 20,
+       "reps": 20,
+       "coeff": 0.85,
+       "bw": 0
+      },
+      {
+       "weight": 10,
+       "reps": 15,
+       "coeff": 0.85,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_25",
+     "name": "Сгибания со штангой обратным хватом",
+     "muscle": "Бицепс",
+     "type": "weight",
+     "coeff": 1,
+     "sets": [
+      {
+       "weight": 15,
+       "reps": 15,
+       "coeff": 1,
+       "bw": 0
+      },
+      {
+       "weight": 20,
+       "reps": 10,
+       "coeff": 1,
+       "bw": 0
+      },
+      {
+       "weight": 15,
+       "reps": 18,
+       "coeff": 1,
+       "bw": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w_imp19",
+   "title": "Грудь/Бицепс/Трицепс",
+   "date": "2026-11-25",
+   "startedAt": 1795608000000,
+   "setsCount": 16,
+   "tonnage": 6706,
+   "items": [
+    {
+     "exId": "ex_0",
+     "name": "Подтягивания",
+     "muscle": "Спина",
+     "type": "bodyweight",
+     "coeff": 1,
+     "sets": [
+      {
+       "weight": 0,
+       "reps": 8,
+       "coeff": 1,
+       "bw": 93
+      },
+      {
+       "weight": 0,
+       "reps": 7,
+       "coeff": 1,
+       "bw": 93
+      },
+      {
+       "weight": 0,
+       "reps": 5,
+       "coeff": 1,
+       "bw": 93
+      }
+     ]
+    },
+    {
+     "exId": "ex_11",
+     "name": "Жим гантелей на наклонной скамье 30°",
+     "muscle": "Грудь",
+     "type": "weight",
+     "coeff": 2,
+     "sets": [
+      {
+       "weight": 22.5,
+       "reps": 12,
+       "coeff": 2,
+       "bw": 0
+      },
+      {
+       "weight": 25.0,
+       "reps": 8,
+       "coeff": 2,
+       "bw": 0
+      },
+      {
+       "weight": 25.0,
+       "reps": 7,
+       "coeff": 2,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_14",
+     "name": "Бабочка",
+     "muscle": "Грудь",
+     "type": "weight",
+     "coeff": 0.8,
+     "sets": [
+      {
+       "weight": 59,
+       "reps": 10,
+       "coeff": 0.8,
+       "bw": 0
+      },
+      {
+       "weight": 64,
+       "reps": 8,
+       "coeff": 0.8,
+       "bw": 0
+      },
+      {
+       "weight": 59,
+       "reps": 9,
+       "coeff": 0.8,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_22",
+     "name": "Сгибания с гантелями дроп-сет",
+     "muscle": "Бицепс",
+     "type": "weight",
+     "coeff": 2,
+     "sets": [
+      {
+       "weight": 17.5,
+       "reps": 12,
+       "coeff": 2,
+       "bw": 0
+      },
+      {
+       "weight": 15,
+       "reps": 6,
+       "coeff": 2,
+       "bw": 0
+      },
+      {
+       "weight": 10,
+       "reps": 6,
+       "coeff": 2,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_24",
+     "name": "Сгибания на скамье Скотта",
+     "muscle": "Бицепс",
+     "type": "weight",
+     "coeff": 1,
+     "sets": [
+      {
+       "weight": 45,
+       "reps": 15,
+       "coeff": 1,
+       "bw": 0
+      },
+      {
+       "weight": 45,
+       "reps": 9,
+       "coeff": 1,
+       "bw": 0
+      },
+      {
+       "weight": 25,
+       "reps": 10,
+       "coeff": 1,
+       "bw": 0
+      },
+      {
+       "weight": 25,
+       "reps": 8,
+       "coeff": 1,
+       "bw": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w_imp20",
+   "title": "Спина/Плечи/Предплечья",
+   "date": "2026-11-24",
+   "startedAt": 1795521600000,
+   "setsCount": 31,
+   "tonnage": 13054,
+   "items": [
+    {
+     "exId": "ex_0",
+     "name": "Подтягивания",
+     "muscle": "Спина",
+     "type": "bodyweight",
+     "coeff": 1,
+     "sets": [
+      {
+       "weight": 0,
+       "reps": 10,
+       "coeff": 1,
+       "bw": 93
+      },
+      {
+       "weight": 0,
+       "reps": 8,
+       "coeff": 1,
+       "bw": 93
+      },
+      {
+       "weight": 0,
+       "reps": 6,
+       "coeff": 1,
+       "bw": 93
+      }
+     ]
+    },
+    {
+     "exId": "ex_1",
+     "name": "Горизонтальная тяга (узкий)",
+     "muscle": "Спина",
+     "type": "weight",
+     "coeff": 1,
+     "sets": [
+      {
+       "weight": 52,
+       "reps": 12,
+       "coeff": 1,
+       "bw": 0
+      },
+      {
+       "weight": 59,
+       "reps": 10,
+       "coeff": 1,
+       "bw": 0
+      },
+      {
+       "weight": 79,
+       "reps": 5,
+       "coeff": 1,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_imp42",
+     "name": "Вертикальный жим в тренажере",
+     "muscle": "Плечи",
+     "type": "weight",
+     "coeff": 0.85,
+     "sets": [
+      {
+       "weight": 35,
+       "reps": 24,
+       "coeff": 0.85,
+       "bw": 0
+      },
+      {
+       "weight": 45,
+       "reps": 20,
+       "coeff": 0.85,
+       "bw": 0
+      },
+      {
+       "weight": 45,
+       "reps": 16,
+       "coeff": 0.85,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_21",
+     "name": "Жим над головой в тренажере",
+     "muscle": "Плечи",
+     "type": "weight",
+     "coeff": 0.85,
+     "sets": [
+      {
+       "weight": 35,
+       "reps": 24,
+       "coeff": 0.85,
+       "bw": 0
+      },
+      {
+       "weight": 35,
+       "reps": 20,
+       "coeff": 0.85,
+       "bw": 0
+      },
+      {
+       "weight": 40,
+       "reps": 12,
+       "coeff": 0.85,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_17",
+     "name": "Махи в стороны в блоке",
+     "muscle": "Плечи",
+     "type": "weight",
+     "coeff": 0.85,
+     "sets": [
+      {
+       "weight": 10,
+       "reps": 20,
+       "coeff": 0.85,
+       "bw": 0
+      },
+      {
+       "weight": 10,
+       "reps": 20,
+       "coeff": 0.85,
+       "bw": 0
+      },
+      {
+       "weight": 15,
+       "reps": 12,
+       "coeff": 0.85,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_23",
+     "name": "Сгибания с гантелями на наклонной скамье 60°",
+     "muscle": "Бицепс",
+     "type": "weight",
+     "coeff": 2,
+     "sets": [
+      {
+       "weight": 15,
+       "reps": 10,
+       "coeff": 2,
+       "bw": 0
+      },
+      {
+       "weight": 15,
+       "reps": 8,
+       "coeff": 2,
+       "bw": 0
+      },
+      {
+       "weight": 15,
+       "reps": 8,
+       "coeff": 2,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_28",
+     "name": "Разгибания из-за головы",
+     "muscle": "Трицепс",
+     "type": "weight",
+     "coeff": 1,
+     "sets": [
+      {
+       "weight": 22.5,
+       "reps": 12,
+       "coeff": 1,
+       "bw": 0
+      },
+      {
+       "weight": 22.5,
+       "reps": 10,
+       "coeff": 1,
+       "bw": 0
+      },
+      {
+       "weight": 22.5,
+       "reps": 9,
+       "coeff": 1,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_27",
+     "name": "Разгибания в блоке",
+     "muscle": "Трицепс",
+     "type": "weight",
+     "coeff": 0.85,
+     "sets": [
+      {
+       "weight": 50,
+       "reps": 15,
+       "coeff": 0.85,
+       "bw": 0
+      },
+      {
+       "weight": 30,
+       "reps": 12,
+       "coeff": 0.85,
+       "bw": 0
+      },
+      {
+       "weight": 50,
+       "reps": 7,
+       "coeff": 0.85,
+       "bw": 0
+      },
+      {
+       "weight": 30,
+       "reps": 6,
+       "coeff": 0.85,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_29",
+     "name": "Скручивания кисти со штангой (сидя)",
+     "muscle": "Предплечье",
+     "type": "weight",
+     "coeff": 1,
+     "sets": [
+      {
+       "weight": 40,
+       "reps": 11,
+       "coeff": 1,
+       "bw": 0
+      },
+      {
+       "weight": 40,
+       "reps": 9,
+       "coeff": 1,
+       "bw": 0
+      },
+      {
+       "weight": 40,
+       "reps": 7,
+       "coeff": 1,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_30",
+     "name": "Скручивания кисти со штангой (стоя)",
+     "muscle": "Предплечье",
+     "type": "weight",
+     "coeff": 1,
+     "sets": [
+      {
+       "weight": 40,
+       "reps": 11,
+       "coeff": 1,
+       "bw": 0
+      },
+      {
+       "weight": 40,
+       "reps": 8,
+       "coeff": 1,
+       "bw": 0
+      },
+      {
+       "weight": 40,
+       "reps": 5,
+       "coeff": 1,
+       "bw": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w_imp18",
+   "title": "Спина/Плечи/Предплечья",
+   "date": "2026-11-20",
+   "startedAt": 1795176000000,
+   "setsCount": 22,
+   "tonnage": 10996,
+   "items": [
+    {
+     "exId": "ex_0",
+     "name": "Подтягивания",
+     "muscle": "Спина",
+     "type": "bodyweight",
+     "coeff": 1,
+     "sets": [
+      {
+       "weight": 0,
+       "reps": 6,
+       "coeff": 1,
+       "bw": 93
+      },
+      {
+       "weight": 0,
+       "reps": 6,
+       "coeff": 1,
+       "bw": 93
+      }
+     ]
+    },
+    {
+     "exId": "ex_1",
+     "name": "Горизонтальная тяга (узкий)",
+     "muscle": "Спина",
+     "type": "weight",
+     "coeff": 1,
+     "sets": [
+      {
+       "weight": 52,
+       "reps": 12,
+       "coeff": 1,
+       "bw": 0
+      },
+      {
+       "weight": 59,
+       "reps": 13,
+       "coeff": 1,
+       "bw": 0
+      },
+      {
+       "weight": 59,
+       "reps": 13,
+       "coeff": 1,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_4",
+     "name": "Вертикальная тяга (узкий)",
+     "muscle": "Спина",
+     "type": "weight",
+     "coeff": 1,
+     "sets": [
+      {
+       "weight": 59,
+       "reps": 10,
+       "coeff": 1,
+       "bw": 0
+      },
+      {
+       "weight": 65,
+       "reps": 8,
+       "coeff": 1,
+       "bw": 0
+      },
+      {
+       "weight": 59,
+       "reps": 10,
+       "coeff": 1,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_18",
+     "name": "Обратная бабочка",
+     "muscle": "Плечи",
+     "type": "weight",
+     "coeff": 0.8,
+     "sets": [
+      {
+       "weight": 50,
+       "reps": 9,
+       "coeff": 0.8,
+       "bw": 0
+      },
+      {
+       "weight": 45,
+       "reps": 8,
+       "coeff": 0.8,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_16",
+     "name": "Махи гантелями в стороны",
+     "muscle": "Плечи",
+     "type": "weight",
+     "coeff": 2,
+     "sets": [
+      {
+       "weight": 8,
+       "reps": 40,
+       "coeff": 2,
+       "bw": 0
+      },
+      {
+       "weight": 8,
+       "reps": 30,
+       "coeff": 2,
+       "bw": 0
+      },
+      {
+       "weight": 8,
+       "reps": 34,
+       "coeff": 2,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_29",
+     "name": "Скручивания кисти со штангой (сидя)",
+     "muscle": "Предплечье",
+     "type": "weight",
+     "coeff": 1,
+     "sets": [
+      {
+       "weight": 35,
+       "reps": 12,
+       "coeff": 1,
+       "bw": 0
+      },
+      {
+       "weight": 35,
+       "reps": 12,
+       "coeff": 1,
+       "bw": 0
+      },
+      {
+       "weight": 35,
+       "reps": 13,
+       "coeff": 1,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_30",
+     "name": "Скручивания кисти со штангой (стоя)",
+     "muscle": "Предплечье",
+     "type": "weight",
+     "coeff": 1,
+     "sets": [
+      {
+       "weight": 35,
+       "reps": 12,
+       "coeff": 1,
+       "bw": 0
+      },
+      {
+       "weight": 35,
+       "reps": 12,
+       "coeff": 1,
+       "bw": 0
+      },
+      {
+       "weight": 35,
+       "reps": 15,
+       "coeff": 1,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_19",
+     "name": "Жим гантелей сидя над головой",
+     "muscle": "Плечи",
+     "type": "weight",
+     "coeff": 2,
+     "sets": [
+      {
+       "weight": 17.5,
+       "reps": 10,
+       "coeff": 2,
+       "bw": 0
+      },
+      {
+       "weight": 17.5,
+       "reps": 13,
+       "coeff": 2,
+       "bw": 0
+      },
+      {
+       "weight": 17.5,
+       "reps": 7,
+       "coeff": 2,
+       "bw": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w_imp17",
+   "title": "Грудь/Бицепс/Трицепс",
+   "date": "2026-11-16",
+   "startedAt": 1794830400000,
+   "setsCount": 22,
+   "tonnage": 8745,
+   "items": [
+    {
+     "exId": "ex_0",
+     "name": "Подтягивания",
+     "muscle": "Спина",
+     "type": "bodyweight",
+     "coeff": 1,
+     "sets": [
+      {
+       "weight": 0,
+       "reps": 6,
+       "coeff": 1,
+       "bw": 93
+      },
+      {
+       "weight": 0,
+       "reps": 6,
+       "coeff": 1,
+       "bw": 93
+      }
+     ]
+    },
+    {
+     "exId": "ex_11",
+     "name": "Жим гантелей на наклонной скамье 30°",
+     "muscle": "Грудь",
+     "type": "weight",
+     "coeff": 2,
+     "sets": [
+      {
+       "weight": 22.5,
+       "reps": 13,
+       "coeff": 2,
+       "bw": 0
+      },
+      {
+       "weight": 25.0,
+       "reps": 9,
+       "coeff": 2,
+       "bw": 0
+      },
+      {
+       "weight": 25.0,
+       "reps": 8,
+       "coeff": 2,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_14",
+     "name": "Бабочка",
+     "muscle": "Грудь",
+     "type": "weight",
+     "coeff": 0.8,
+     "sets": [
+      {
+       "weight": 50,
+       "reps": 12,
+       "coeff": 0.8,
+       "bw": 0
+      },
+      {
+       "weight": 65,
+       "reps": 13,
+       "coeff": 0.8,
+       "bw": 0
+      },
+      {
+       "weight": 60,
+       "reps": 10,
+       "coeff": 0.8,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_22",
+     "name": "Сгибания с гантелями дроп-сет",
+     "muscle": "Бицепс",
+     "type": "weight",
+     "coeff": 2,
+     "sets": [
+      {
+       "weight": 20,
+       "reps": 10,
+       "coeff": 2,
+       "bw": 0
+      },
+      {
+       "weight": 17.5,
+       "reps": 6,
+       "coeff": 2,
+       "bw": 0
+      },
+      {
+       "weight": 15,
+       "reps": 5,
+       "coeff": 2,
+       "bw": 0
+      },
+      {
+       "weight": 10,
+       "reps": 6,
+       "coeff": 2,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_28",
+     "name": "Разгибания из-за головы",
+     "muscle": "Трицепс",
+     "type": "weight",
+     "coeff": 1,
+     "sets": [
+      {
+       "weight": 22.5,
+       "reps": 10,
+       "coeff": 1,
+       "bw": 0
+      },
+      {
+       "weight": 22.5,
+       "reps": 10,
+       "coeff": 1,
+       "bw": 0
+      },
+      {
+       "weight": 22.5,
+       "reps": 12,
+       "coeff": 1,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_24",
+     "name": "Сгибания на скамье Скотта",
+     "muscle": "Бицепс",
+     "type": "weight",
+     "coeff": 1,
+     "sets": [
+      {
+       "weight": 22.5,
+       "reps": 20,
+       "coeff": 1,
+       "bw": 0
+      },
+      {
+       "weight": 22.5,
+       "reps": 20,
+       "coeff": 1,
+       "bw": 0
+      },
+      {
+       "weight": 20,
+       "reps": 20,
+       "coeff": 1,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_27",
+     "name": "Разгибания в блоке",
+     "muscle": "Трицепс",
+     "type": "weight",
+     "coeff": 0.85,
+     "sets": [
+      {
+       "weight": 60,
+       "reps": 12,
+       "coeff": 0.85,
+       "bw": 0
+      },
+      {
+       "weight": 30,
+       "reps": 10,
+       "coeff": 0.85,
+       "bw": 0
+      },
+      {
+       "weight": 50,
+       "reps": 15,
+       "coeff": 0.85,
+       "bw": 0
+      },
+      {
+       "weight": 30,
+       "reps": 6,
+       "coeff": 0.85,
+       "bw": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w_imp16",
+   "title": "Верх",
+   "date": "2026-11-15",
+   "startedAt": 1794744000000,
+   "setsCount": 28,
+   "tonnage": 11982,
+   "items": [
+    {
+     "exId": "ex_0",
+     "name": "Подтягивания",
+     "muscle": "Спина",
+     "type": "bodyweight",
+     "coeff": 1,
+     "sets": [
+      {
+       "weight": 0,
+       "reps": 8,
+       "coeff": 1,
+       "bw": 93
+      },
+      {
+       "weight": 0,
+       "reps": 5,
+       "coeff": 1,
+       "bw": 93
+      },
+      {
+       "weight": 0,
+       "reps": 6,
+       "coeff": 1,
+       "bw": 93
+      }
+     ]
+    },
+    {
+     "exId": "ex_1",
+     "name": "Горизонтальная тяга (узкий)",
+     "muscle": "Спина",
+     "type": "weight",
+     "coeff": 1,
+     "sets": [
+      {
+       "weight": 59,
+       "reps": 12,
+       "coeff": 1,
+       "bw": 0
+      },
+      {
+       "weight": 59,
+       "reps": 12,
+       "coeff": 1,
+       "bw": 0
+      },
+      {
+       "weight": 59,
+       "reps": 10,
+       "coeff": 1,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_5",
+     "name": "Вертикальная тяга (средний)",
+     "muscle": "Спина",
+     "type": "weight",
+     "coeff": 1,
+     "sets": [
+      {
+       "weight": 52,
+       "reps": 8,
+       "coeff": 1,
+       "bw": 0
+      },
+      {
+       "weight": 59,
+       "reps": 12,
+       "coeff": 1,
+       "bw": 0
+      },
+      {
+       "weight": 59,
+       "reps": 11,
+       "coeff": 1,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_11",
+     "name": "Жим гантелей на наклонной скамье 30°",
+     "muscle": "Грудь",
+     "type": "weight",
+     "coeff": 2,
+     "sets": [
+      {
+       "weight": 22.5,
+       "reps": 11,
+       "coeff": 2,
+       "bw": 0
+      },
+      {
+       "weight": 25.0,
+       "reps": 8,
+       "coeff": 2,
+       "bw": 0
+      },
+      {
+       "weight": 25.0,
+       "reps": 7,
+       "coeff": 2,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_14",
+     "name": "Бабочка",
+     "muscle": "Грудь",
+     "type": "weight",
+     "coeff": 0.8,
+     "sets": [
+      {
+       "weight": 54,
+       "reps": 12,
+       "coeff": 0.8,
+       "bw": 0
+      },
+      {
+       "weight": 54,
+       "reps": 10,
+       "coeff": 0.8,
+       "bw": 0
+      },
+      {
+       "weight": 50,
+       "reps": 12,
+       "coeff": 0.8,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_23",
+     "name": "Сгибания с гантелями на наклонной скамье 60°",
+     "muscle": "Бицепс",
+     "type": "weight",
+     "coeff": 2,
+     "sets": [
+      {
+       "weight": 12.5,
+       "reps": 10,
+       "coeff": 2,
+       "bw": 0
+      },
+      {
+       "weight": 15,
+       "reps": 8,
+       "coeff": 2,
+       "bw": 0
+      },
+      {
+       "weight": 15,
+       "reps": 7,
+       "coeff": 2,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_28",
+     "name": "Разгибания из-за головы",
+     "muscle": "Трицепс",
+     "type": "weight",
+     "coeff": 1,
+     "sets": [
+      {
+       "weight": 20,
+       "reps": 12,
+       "coeff": 1,
+       "bw": 0
+      },
+      {
+       "weight": 20,
+       "reps": 11,
+       "coeff": 1,
+       "bw": 0
+      },
+      {
+       "weight": 22.5,
+       "reps": 10,
+       "coeff": 1,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_26",
+     "name": "Сгибания с W грифом",
+     "muscle": "Бицепс",
+     "type": "weight",
+     "coeff": 1,
+     "sets": [
+      {
+       "weight": 28,
+       "reps": 10,
+       "coeff": 1,
+       "bw": 0
+      },
+      {
+       "weight": 28,
+       "reps": 10,
+       "coeff": 1,
+       "bw": 0
+      },
+      {
+       "weight": 28,
+       "reps": 9,
+       "coeff": 1,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_27",
+     "name": "Разгибания в блоке",
+     "muscle": "Трицепс",
+     "type": "weight",
+     "coeff": 0.85,
+     "sets": [
+      {
+       "weight": 50,
+       "reps": 15,
+       "coeff": 0.85,
+       "bw": 0
+      },
+      {
+       "weight": 30,
+       "reps": 11,
+       "coeff": 0.85,
+       "bw": 0
+      },
+      {
+       "weight": 40,
+       "reps": 13,
+       "coeff": 0.85,
+       "bw": 0
+      },
+      {
+       "weight": 20,
+       "reps": 12,
+       "coeff": 0.85,
+       "bw": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w_imp15",
+   "title": "Ноги/Плечи",
+   "date": "2026-11-12",
+   "startedAt": 1794484800000,
+   "setsCount": 25,
+   "tonnage": 14476,
+   "items": [
+    {
+     "exId": "ex_0",
+     "name": "Подтягивания",
+     "muscle": "Спина",
+     "type": "bodyweight",
+     "coeff": 1,
+     "sets": [
+      {
+       "weight": 0,
+       "reps": 7,
+       "coeff": 1,
+       "bw": 93
+      },
+      {
+       "weight": 0,
+       "reps": 6,
+       "coeff": 1,
+       "bw": 93
+      }
+     ]
+    },
+    {
+     "exId": "ex_31",
+     "name": "Присед в гакке",
+     "muscle": "Ноги",
+     "type": "weight",
+     "coeff": 0.75,
+     "sets": [
+      {
+       "weight": 50,
+       "reps": 15,
+       "coeff": 0.75,
+       "bw": 0
+      },
+      {
+       "weight": 60,
+       "reps": 10,
+       "coeff": 0.75,
+       "bw": 0
+      },
+      {
+       "weight": 65,
+       "reps": 9,
+       "coeff": 0.75,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_33",
+     "name": "Сгибания ног лежа",
+     "muscle": "Ноги",
+     "type": "weight",
+     "coeff": 0.85,
+     "sets": [
+      {
+       "weight": 41,
+       "reps": 12,
+       "coeff": 0.85,
+       "bw": 0
+      },
+      {
+       "weight": 46,
+       "reps": 9,
+       "coeff": 0.85,
+       "bw": 0
+      },
+      {
+       "weight": 41,
+       "reps": 8,
+       "coeff": 0.85,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_34",
+     "name": "Сгибания ног сидя",
+     "muscle": "Ноги",
+     "type": "weight",
+     "coeff": 0.85,
+     "sets": [
+      {
+       "weight": 46,
+       "reps": 13,
+       "coeff": 0.85,
+       "bw": 0
+      },
+      {
+       "weight": 52,
+       "reps": 14,
+       "coeff": 0.85,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_35",
+     "name": "Разгибания ног сидя",
+     "muscle": "Ноги",
+     "type": "weight",
+     "coeff": 0.85,
+     "sets": [
+      {
+       "weight": 91,
+       "reps": 13,
+       "coeff": 0.85,
+       "bw": 0
+      },
+      {
+       "weight": 91,
+       "reps": 13,
+       "coeff": 0.85,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_36",
+     "name": "Подъем на носки",
+     "muscle": "Ноги",
+     "type": "weight",
+     "coeff": 0.85,
+     "sets": [
+      {
+       "weight": 85,
+       "reps": 17,
+       "coeff": 0.85,
+       "bw": 0
+      },
+      {
+       "weight": 85,
+       "reps": 17,
+       "coeff": 0.85,
+       "bw": 0
+      },
+      {
+       "weight": 85,
+       "reps": 15,
+       "coeff": 0.85,
+       "bw": 0
+      },
+      {
+       "weight": 85,
+       "reps": 14,
+       "coeff": 0.85,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_19",
+     "name": "Жим гантелей сидя над головой",
+     "muscle": "Плечи",
+     "type": "weight",
+     "coeff": 2,
+     "sets": [
+      {
+       "weight": 15,
+       "reps": 15,
+       "coeff": 2,
+       "bw": 0
+      },
+      {
+       "weight": 17.5,
+       "reps": 10,
+       "coeff": 2,
+       "bw": 0
+      },
+      {
+       "weight": 17.5,
+       "reps": 10,
+       "coeff": 2,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_16",
+     "name": "Махи гантелями в стороны",
+     "muscle": "Плечи",
+     "type": "weight",
+     "coeff": 2,
+     "sets": [
+      {
+       "weight": 8,
+       "reps": 36,
+       "coeff": 2,
+       "bw": 0
+      },
+      {
+       "weight": 8,
+       "reps": 32,
+       "coeff": 2,
+       "bw": 0
+      },
+      {
+       "weight": 8,
+       "reps": 28,
+       "coeff": 2,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_17",
+     "name": "Махи в стороны в блоке",
+     "muscle": "Плечи",
+     "type": "weight",
+     "coeff": 0.85,
+     "sets": [
+      {
+       "weight": 10,
+       "reps": 16,
+       "coeff": 0.85,
+       "bw": 0
+      },
+      {
+       "weight": 10,
+       "reps": 16,
+       "coeff": 0.85,
+       "bw": 0
+      },
+      {
+       "weight": 10,
+       "reps": 14,
+       "coeff": 0.85,
+       "bw": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w_imp14",
+   "title": "Спина/Плечи/Предплечья",
+   "date": "2026-11-10",
+   "startedAt": 1794312000000,
+   "setsCount": 22,
+   "tonnage": 9325,
+   "items": [
+    {
+     "exId": "ex_0",
+     "name": "Подтягивания",
+     "muscle": "Спина",
+     "type": "bodyweight",
+     "coeff": 1,
+     "sets": [
+      {
+       "weight": 0,
+       "reps": 5,
+       "coeff": 1,
+       "bw": 93
+      },
+      {
+       "weight": 0,
+       "reps": 5,
+       "coeff": 1,
+       "bw": 93
+      }
+     ]
+    },
+    {
+     "exId": "ex_1",
+     "name": "Горизонтальная тяга (узкий)",
+     "muscle": "Спина",
+     "type": "weight",
+     "coeff": 1,
+     "sets": [
+      {
+       "weight": 52,
+       "reps": 15,
+       "coeff": 1,
+       "bw": 0
+      },
+      {
+       "weight": 59,
+       "reps": 12,
+       "coeff": 1,
+       "bw": 0
+      },
+      {
+       "weight": 59,
+       "reps": 12,
+       "coeff": 1,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_4",
+     "name": "Вертикальная тяга (узкий)",
+     "muscle": "Спина",
+     "type": "weight",
+     "coeff": 1,
+     "sets": [
+      {
+       "weight": 59,
+       "reps": 9,
+       "coeff": 1,
+       "bw": 0
+      },
+      {
+       "weight": 59,
+       "reps": 10,
+       "coeff": 1,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_7",
+     "name": "Гиперэкстензия",
+     "muscle": "Спина",
+     "type": "weight",
+     "coeff": 1,
+     "sets": [
+      {
+       "weight": 15,
+       "reps": 18,
+       "coeff": 1,
+       "bw": 0
+      },
+      {
+       "weight": 15,
+       "reps": 16,
+       "coeff": 1,
+       "bw": 0
+      },
+      {
+       "weight": 15,
+       "reps": 16,
+       "coeff": 1,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_16",
+     "name": "Махи гантелями в стороны",
+     "muscle": "Плечи",
+     "type": "weight",
+     "coeff": 2,
+     "sets": [
+      {
+       "weight": 8,
+       "reps": 40,
+       "coeff": 2,
+       "bw": 0
+      },
+      {
+       "weight": 8,
+       "reps": 32,
+       "coeff": 2,
+       "bw": 0
+      },
+      {
+       "weight": 8,
+       "reps": 32,
+       "coeff": 2,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_17",
+     "name": "Махи в стороны в блоке",
+     "muscle": "Плечи",
+     "type": "weight",
+     "coeff": 0.85,
+     "sets": [
+      {
+       "weight": 10,
+       "reps": 20,
+       "coeff": 0.85,
+       "bw": 0
+      },
+      {
+       "weight": 10,
+       "reps": 18,
+       "coeff": 0.85,
+       "bw": 0
+      },
+      {
+       "weight": 10,
+       "reps": 16,
+       "coeff": 0.85,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_29",
+     "name": "Скручивания кисти со штангой (сидя)",
+     "muscle": "Предплечье",
+     "type": "weight",
+     "coeff": 1,
+     "sets": [
+      {
+       "weight": 35,
+       "reps": 9,
+       "coeff": 1,
+       "bw": 0
+      },
+      {
+       "weight": 35,
+       "reps": 12,
+       "coeff": 1,
+       "bw": 0
+      },
+      {
+       "weight": 35,
+       "reps": 9,
+       "coeff": 1,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_30",
+     "name": "Скручивания кисти со штангой (стоя)",
+     "muscle": "Предплечье",
+     "type": "weight",
+     "coeff": 1,
+     "sets": [
+      {
+       "weight": 35,
+       "reps": 12,
+       "coeff": 1,
+       "bw": 0
+      },
+      {
+       "weight": 35,
+       "reps": 12,
+       "coeff": 1,
+       "bw": 0
+      },
+      {
+       "weight": 35,
+       "reps": 9,
+       "coeff": 1,
+       "bw": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w_imp13",
+   "title": "Грудь/Бицепс/Трицепс",
+   "date": "2026-11-09",
+   "startedAt": 1794225600000,
+   "setsCount": 24,
+   "tonnage": 8433,
+   "items": [
+    {
+     "exId": "ex_0",
+     "name": "Подтягивания",
+     "muscle": "Спина",
+     "type": "bodyweight",
+     "coeff": 1,
+     "sets": [
+      {
+       "weight": 0,
+       "reps": 6,
+       "coeff": 1,
+       "bw": 93
+      },
+      {
+       "weight": 0,
+       "reps": 5,
+       "coeff": 1,
+       "bw": 93
+      }
+     ]
+    },
+    {
+     "exId": "ex_11",
+     "name": "Жим гантелей на наклонной скамье 30°",
+     "muscle": "Грудь",
+     "type": "weight",
+     "coeff": 2,
+     "sets": [
+      {
+       "weight": 22.5,
+       "reps": 10,
+       "coeff": 2,
+       "bw": 0
+      },
+      {
+       "weight": 22.5,
+       "reps": 9,
+       "coeff": 2,
+       "bw": 0
+      },
+      {
+       "weight": 25.0,
+       "reps": 6,
+       "coeff": 2,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_14",
+     "name": "Бабочка",
+     "muscle": "Грудь",
+     "type": "weight",
+     "coeff": 0.8,
+     "sets": [
+      {
+       "weight": 50,
+       "reps": 10,
+       "coeff": 0.8,
+       "bw": 0
+      },
+      {
+       "weight": 55,
+       "reps": 8,
+       "coeff": 0.8,
+       "bw": 0
+      },
+      {
+       "weight": 50,
+       "reps": 10,
+       "coeff": 0.8,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_22",
+     "name": "Сгибания с гантелями дроп-сет",
+     "muscle": "Бицепс",
+     "type": "weight",
+     "coeff": 2,
+     "sets": [
+      {
+       "weight": 17.5,
+       "reps": 12,
+       "coeff": 2,
+       "bw": 0
+      },
+      {
+       "weight": 15,
+       "reps": 6,
+       "coeff": 2,
+       "bw": 0
+      },
+      {
+       "weight": 12.5,
+       "reps": 5,
+       "coeff": 2,
+       "bw": 0
+      },
+      {
+       "weight": 10,
+       "reps": 5,
+       "coeff": 2,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_28",
+     "name": "Разгибания из-за головы",
+     "muscle": "Трицепс",
+     "type": "weight",
+     "coeff": 1,
+     "sets": [
+      {
+       "weight": 20,
+       "reps": 10,
+       "coeff": 1,
+       "bw": 0
+      },
+      {
+       "weight": 20,
+       "reps": 10,
+       "coeff": 1,
+       "bw": 0
+      },
+      {
+       "weight": 20,
+       "reps": 10,
+       "coeff": 1,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_24",
+     "name": "Сгибания на скамье Скотта",
+     "muscle": "Бицепс",
+     "type": "weight",
+     "coeff": 1,
+     "sets": [
+      {
+       "weight": 20,
+       "reps": 20,
+       "coeff": 1,
+       "bw": 0
+      },
+      {
+       "weight": 20,
+       "reps": 20,
+       "coeff": 1,
+       "bw": 0
+      },
+      {
+       "weight": 20,
+       "reps": 20,
+       "coeff": 1,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_27",
+     "name": "Разгибания в блоке",
+     "muscle": "Трицепс",
+     "type": "weight",
+     "coeff": 0.85,
+     "sets": [
+      {
+       "weight": 50,
+       "reps": 15,
+       "coeff": 0.85,
+       "bw": 0
+      },
+      {
+       "weight": 50,
+       "reps": 15,
+       "coeff": 0.85,
+       "bw": 0
+      },
+      {
+       "weight": 40,
+       "reps": 13,
+       "coeff": 0.85,
+       "bw": 0
+      },
+      {
+       "weight": 20,
+       "reps": 13,
+       "coeff": 0.85,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_25",
+     "name": "Сгибания со штангой обратным хватом",
+     "muscle": "Бицепс",
+     "type": "weight",
+     "coeff": 1,
+     "sets": [
+      {
+       "weight": 20,
+       "reps": 15,
+       "coeff": 1,
+       "bw": 0
+      },
+      {
+       "weight": 20,
+       "reps": 12,
+       "coeff": 1,
+       "bw": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w_imp12",
+   "title": "Верх",
+   "date": "2026-11-08",
+   "startedAt": 1794139200000,
+   "setsCount": 23,
+   "tonnage": 10316,
+   "items": [
+    {
+     "exId": "ex_0",
+     "name": "Подтягивания",
+     "muscle": "Спина",
+     "type": "bodyweight",
+     "coeff": 1,
+     "sets": [
+      {
+       "weight": 0,
+       "reps": 5,
+       "coeff": 1,
+       "bw": 93
+      },
+      {
+       "weight": 0,
+       "reps": 5,
+       "coeff": 1,
+       "bw": 93
+      }
+     ]
+    },
+    {
+     "exId": "ex_1",
+     "name": "Горизонтальная тяга (узкий)",
+     "muscle": "Спина",
+     "type": "weight",
+     "coeff": 1,
+     "sets": [
+      {
+       "weight": 52,
+       "reps": 14,
+       "coeff": 1,
+       "bw": 0
+      },
+      {
+       "weight": 59,
+       "reps": 10,
+       "coeff": 1,
+       "bw": 0
+      },
+      {
+       "weight": 59,
+       "reps": 10,
+       "coeff": 1,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_5",
+     "name": "Вертикальная тяга (средний)",
+     "muscle": "Спина",
+     "type": "weight",
+     "coeff": 1,
+     "sets": [
+      {
+       "weight": 52,
+       "reps": 10,
+       "coeff": 1,
+       "bw": 0
+      },
+      {
+       "weight": 59,
+       "reps": 8,
+       "coeff": 1,
+       "bw": 0
+      },
+      {
+       "weight": 59,
+       "reps": 10,
+       "coeff": 1,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_11",
+     "name": "Жим гантелей на наклонной скамье 30°",
+     "muscle": "Грудь",
+     "type": "weight",
+     "coeff": 2,
+     "sets": [
+      {
+       "weight": 22.5,
+       "reps": 10,
+       "coeff": 2,
+       "bw": 0
+      },
+      {
+       "weight": 25.0,
+       "reps": 8,
+       "coeff": 2,
+       "bw": 0
+      },
+      {
+       "weight": 25.0,
+       "reps": 7,
+       "coeff": 2,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_14",
+     "name": "Бабочка",
+     "muscle": "Грудь",
+     "type": "weight",
+     "coeff": 0.8,
+     "sets": [
+      {
+       "weight": 50,
+       "reps": 12,
+       "coeff": 0.8,
+       "bw": 0
+      },
+      {
+       "weight": 54,
+       "reps": 11,
+       "coeff": 0.8,
+       "bw": 0
+      },
+      {
+       "weight": 54,
+       "reps": 10,
+       "coeff": 0.8,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_23",
+     "name": "Сгибания с гантелями на наклонной скамье 60°",
+     "muscle": "Бицепс",
+     "type": "weight",
+     "coeff": 2,
+     "sets": [
+      {
+       "weight": 12.5,
+       "reps": 9,
+       "coeff": 2,
+       "bw": 0
+      },
+      {
+       "weight": 15,
+       "reps": 6,
+       "coeff": 2,
+       "bw": 0
+      },
+      {
+       "weight": 15,
+       "reps": 7,
+       "coeff": 2,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_26",
+     "name": "Сгибания с W грифом",
+     "muscle": "Бицепс",
+     "type": "weight",
+     "coeff": 1,
+     "sets": [
+      {
+       "weight": 28,
+       "reps": 10,
+       "coeff": 1,
+       "bw": 0
+      },
+      {
+       "weight": 28,
+       "reps": 10,
+       "coeff": 1,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_27",
+     "name": "Разгибания в блоке",
+     "muscle": "Трицепс",
+     "type": "weight",
+     "coeff": 0.85,
+     "sets": [
+      {
+       "weight": 50,
+       "reps": 17,
+       "coeff": 0.85,
+       "bw": 0
+      },
+      {
+       "weight": 50,
+       "reps": 16,
+       "coeff": 0.85,
+       "bw": 0
+      },
+      {
+       "weight": 40,
+       "reps": 15,
+       "coeff": 0.85,
+       "bw": 0
+      },
+      {
+       "weight": 20,
+       "reps": 13,
+       "coeff": 0.85,
+       "bw": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w_imp11",
+   "title": "Ноги/Плечи",
+   "date": "2026-11-07",
+   "startedAt": 1794052800000,
+   "setsCount": 26,
+   "tonnage": 13692,
+   "items": [
+    {
+     "exId": "ex_0",
+     "name": "Подтягивания",
+     "muscle": "Спина",
+     "type": "bodyweight",
+     "coeff": 1,
+     "sets": [
+      {
+       "weight": 0,
+       "reps": 6,
+       "coeff": 1,
+       "bw": 93
+      },
+      {
+       "weight": 0,
+       "reps": 5,
+       "coeff": 1,
+       "bw": 93
+      },
+      {
+       "weight": 0,
+       "reps": 5,
+       "coeff": 1,
+       "bw": 93
+      }
+     ]
+    },
+    {
+     "exId": "ex_31",
+     "name": "Присед в гакке",
+     "muscle": "Ноги",
+     "type": "weight",
+     "coeff": 0.75,
+     "sets": [
+      {
+       "weight": 40,
+       "reps": 15,
+       "coeff": 0.75,
+       "bw": 0
+      },
+      {
+       "weight": 60,
+       "reps": 10,
+       "coeff": 0.75,
+       "bw": 0
+      },
+      {
+       "weight": 60,
+       "reps": 9,
+       "coeff": 0.75,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_33",
+     "name": "Сгибания ног лежа",
+     "muscle": "Ноги",
+     "type": "weight",
+     "coeff": 0.85,
+     "sets": [
+      {
+       "weight": 41,
+       "reps": 12,
+       "coeff": 0.85,
+       "bw": 0
+      },
+      {
+       "weight": 46,
+       "reps": 9,
+       "coeff": 0.85,
+       "bw": 0
+      },
+      {
+       "weight": 46,
+       "reps": 7,
+       "coeff": 0.85,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_34",
+     "name": "Сгибания ног сидя",
+     "muscle": "Ноги",
+     "type": "weight",
+     "coeff": 0.85,
+     "sets": [
+      {
+       "weight": 46,
+       "reps": 12,
+       "coeff": 0.85,
+       "bw": 0
+      },
+      {
+       "weight": 46,
+       "reps": 12,
+       "coeff": 0.85,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_35",
+     "name": "Разгибания ног сидя",
+     "muscle": "Ноги",
+     "type": "weight",
+     "coeff": 0.85,
+     "sets": [
+      {
+       "weight": 82,
+       "reps": 13,
+       "coeff": 0.85,
+       "bw": 0
+      },
+      {
+       "weight": 91,
+       "reps": 13,
+       "coeff": 0.85,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_36",
+     "name": "Подъем на носки",
+     "muscle": "Ноги",
+     "type": "weight",
+     "coeff": 0.85,
+     "sets": [
+      {
+       "weight": 80,
+       "reps": 15,
+       "coeff": 0.85,
+       "bw": 0
+      },
+      {
+       "weight": 85,
+       "reps": 15,
+       "coeff": 0.85,
+       "bw": 0
+      },
+      {
+       "weight": 85,
+       "reps": 15,
+       "coeff": 0.85,
+       "bw": 0
+      },
+      {
+       "weight": 85,
+       "reps": 15,
+       "coeff": 0.85,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_19",
+     "name": "Жим гантелей сидя над головой",
+     "muscle": "Плечи",
+     "type": "weight",
+     "coeff": 2,
+     "sets": [
+      {
+       "weight": 15,
+       "reps": 12,
+       "coeff": 2,
+       "bw": 0
+      },
+      {
+       "weight": 17.5,
+       "reps": 8,
+       "coeff": 2,
+       "bw": 0
+      },
+      {
+       "weight": 17.5,
+       "reps": 8,
+       "coeff": 2,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_16",
+     "name": "Махи гантелями в стороны",
+     "muscle": "Плечи",
+     "type": "weight",
+     "coeff": 2,
+     "sets": [
+      {
+       "weight": 8,
+       "reps": 28,
+       "coeff": 2,
+       "bw": 0
+      },
+      {
+       "weight": 8,
+       "reps": 28,
+       "coeff": 2,
+       "bw": 0
+      },
+      {
+       "weight": 8,
+       "reps": 34,
+       "coeff": 2,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_17",
+     "name": "Махи в стороны в блоке",
+     "muscle": "Плечи",
+     "type": "weight",
+     "coeff": 0.85,
+     "sets": [
+      {
+       "weight": 10,
+       "reps": 12,
+       "coeff": 0.85,
+       "bw": 0
+      },
+      {
+       "weight": 10,
+       "reps": 16,
+       "coeff": 0.85,
+       "bw": 0
+      },
+      {
+       "weight": 10,
+       "reps": 16,
+       "coeff": 0.85,
+       "bw": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w_imp10",
+   "title": "Спина/Плечи/Предплечья",
+   "date": "2026-11-05",
+   "startedAt": 1793880000000,
+   "setsCount": 21,
+   "tonnage": 8668,
+   "items": [
+    {
+     "exId": "ex_0",
+     "name": "Подтягивания",
+     "muscle": "Спина",
+     "type": "bodyweight",
+     "coeff": 1,
+     "sets": [
+      {
+       "weight": 0,
+       "reps": 6,
+       "coeff": 1,
+       "bw": 93
+      },
+      {
+       "weight": 0,
+       "reps": 5,
+       "coeff": 1,
+       "bw": 93
+      }
+     ]
+    },
+    {
+     "exId": "ex_1",
+     "name": "Горизонтальная тяга (узкий)",
+     "muscle": "Спина",
+     "type": "weight",
+     "coeff": 1,
+     "sets": [
+      {
+       "weight": 52,
+       "reps": 12,
+       "coeff": 1,
+       "bw": 0
+      },
+      {
+       "weight": 59,
+       "reps": 12,
+       "coeff": 1,
+       "bw": 0
+      },
+      {
+       "weight": 65,
+       "reps": 10,
+       "coeff": 1,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_4",
+     "name": "Вертикальная тяга (узкий)",
+     "muscle": "Спина",
+     "type": "weight",
+     "coeff": 1,
+     "sets": [
+      {
+       "weight": 59,
+       "reps": 12,
+       "coeff": 1,
+       "bw": 0
+      },
+      {
+       "weight": 59,
+       "reps": 9,
+       "coeff": 1,
+       "bw": 0
+      },
+      {
+       "weight": 65,
+       "reps": 7,
+       "coeff": 1,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_7",
+     "name": "Гиперэкстензия",
+     "muscle": "Спина",
+     "type": "weight",
+     "coeff": 1,
+     "sets": [
+      {
+       "weight": 15,
+       "reps": 18,
+       "coeff": 1,
+       "bw": 0
+      },
+      {
+       "weight": 15,
+       "reps": 16,
+       "coeff": 1,
+       "bw": 0
+      },
+      {
+       "weight": 15,
+       "reps": 14,
+       "coeff": 1,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_18",
+     "name": "Обратная бабочка",
+     "muscle": "Плечи",
+     "type": "weight",
+     "coeff": 0.8,
+     "sets": [
+      {
+       "weight": 40,
+       "reps": 6,
+       "coeff": 0.8,
+       "bw": 0
+      },
+      {
+       "weight": 40,
+       "reps": 10,
+       "coeff": 0.8,
+       "bw": 0
+      },
+      {
+       "weight": 40,
+       "reps": 10,
+       "coeff": 0.8,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_16",
+     "name": "Махи гантелями в стороны",
+     "muscle": "Плечи",
+     "type": "weight",
+     "coeff": 2,
+     "sets": [
+      {
+       "weight": 8,
+       "reps": 36,
+       "coeff": 2,
+       "bw": 0
+      },
+      {
+       "weight": 8,
+       "reps": 28,
+       "coeff": 2,
+       "bw": 0
+      },
+      {
+       "weight": 8,
+       "reps": 24,
+       "coeff": 2,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_17",
+     "name": "Махи в стороны в блоке",
+     "muscle": "Плечи",
+     "type": "weight",
+     "coeff": 0.85,
+     "sets": [
+      {
+       "weight": 10,
+       "reps": 14,
+       "coeff": 0.85,
+       "bw": 0
+      },
+      {
+       "weight": 10,
+       "reps": 20,
+       "coeff": 0.85,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_29",
+     "name": "Скручивания кисти со штангой (сидя)",
+     "muscle": "Предплечье",
+     "type": "weight",
+     "coeff": 1,
+     "sets": [
+      {
+       "weight": 30,
+       "reps": 12,
+       "coeff": 1,
+       "bw": 0
+      },
+      {
+       "weight": 30,
+       "reps": 12,
+       "coeff": 1,
+       "bw": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w_imp9",
+   "title": "Грудь/Бицепс/Трицепс",
+   "date": "2026-11-04",
+   "startedAt": 1793793600000,
+   "setsCount": 26,
+   "tonnage": 9102,
+   "items": [
+    {
+     "exId": "ex_0",
+     "name": "Подтягивания",
+     "muscle": "Спина",
+     "type": "bodyweight",
+     "coeff": 1,
+     "sets": [
+      {
+       "weight": 0,
+       "reps": 7,
+       "coeff": 1,
+       "bw": 93
+      },
+      {
+       "weight": 0,
+       "reps": 5,
+       "coeff": 1,
+       "bw": 93
+      },
+      {
+       "weight": 0,
+       "reps": 5,
+       "coeff": 1,
+       "bw": 93
+      }
+     ]
+    },
+    {
+     "exId": "ex_12",
+     "name": "Жим штанги лежа",
+     "muscle": "Грудь",
+     "type": "weight",
+     "coeff": 1,
+     "sets": [
+      {
+       "weight": 50,
+       "reps": 10,
+       "coeff": 1,
+       "bw": 0
+      },
+      {
+       "weight": 60,
+       "reps": 5,
+       "coeff": 1,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_11",
+     "name": "Жим гантелей на наклонной скамье 30°",
+     "muscle": "Грудь",
+     "type": "weight",
+     "coeff": 2,
+     "sets": [
+      {
+       "weight": 20.0,
+       "reps": 10,
+       "coeff": 2,
+       "bw": 0
+      },
+      {
+       "weight": 22.5,
+       "reps": 6,
+       "coeff": 2,
+       "bw": 0
+      },
+      {
+       "weight": 22.5,
+       "reps": 7,
+       "coeff": 2,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_14",
+     "name": "Бабочка",
+     "muscle": "Грудь",
+     "type": "weight",
+     "coeff": 0.8,
+     "sets": [
+      {
+       "weight": 50,
+       "reps": 10,
+       "coeff": 0.8,
+       "bw": 0
+      },
+      {
+       "weight": 50,
+       "reps": 10,
+       "coeff": 0.8,
+       "bw": 0
+      },
+      {
+       "weight": 55,
+       "reps": 8,
+       "coeff": 0.8,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_28",
+     "name": "Разгибания из-за головы",
+     "muscle": "Трицепс",
+     "type": "weight",
+     "coeff": 1,
+     "sets": [
+      {
+       "weight": 20,
+       "reps": 8,
+       "coeff": 1,
+       "bw": 0
+      },
+      {
+       "weight": 20,
+       "reps": 8,
+       "coeff": 1,
+       "bw": 0
+      },
+      {
+       "weight": 20,
+       "reps": 8,
+       "coeff": 1,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_27",
+     "name": "Разгибания в блоке",
+     "muscle": "Трицепс",
+     "type": "weight",
+     "coeff": 0.85,
+     "sets": [
+      {
+       "weight": 40,
+       "reps": 16,
+       "coeff": 0.85,
+       "bw": 0
+      },
+      {
+       "weight": 40,
+       "reps": 14,
+       "coeff": 0.85,
+       "bw": 0
+      },
+      {
+       "weight": 40,
+       "reps": 16,
+       "coeff": 0.85,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_22",
+     "name": "Сгибания с гантелями дроп-сет",
+     "muscle": "Бицепс",
+     "type": "weight",
+     "coeff": 2,
+     "sets": [
+      {
+       "weight": 15,
+       "reps": 14,
+       "coeff": 2,
+       "bw": 0
+      },
+      {
+       "weight": 12.5,
+       "reps": 7,
+       "coeff": 2,
+       "bw": 0
+      },
+      {
+       "weight": 10,
+       "reps": 7,
+       "coeff": 2,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_24",
+     "name": "Сгибания на скамье Скотта",
+     "muscle": "Бицепс",
+     "type": "weight",
+     "coeff": 1,
+     "sets": [
+      {
+       "weight": 20,
+       "reps": 20,
+       "coeff": 1,
+       "bw": 0
+      },
+      {
+       "weight": 20,
+       "reps": 20,
+       "coeff": 1,
+       "bw": 0
+      },
+      {
+       "weight": 20,
+       "reps": 20,
+       "coeff": 1,
+       "bw": 0
+      }
+     ]
+    },
+    {
+     "exId": "ex_25",
+     "name": "Сгибания со штангой обратным хватом",
+     "muscle": "Бицепс",
+     "type": "weight",
+     "coeff": 1,
+     "sets": [
+      {
+       "weight": 20,
+       "reps": 10,
+       "coeff": 1,
+       "bw": 0
+      },
+      {
+       "weight": 15,
+       "reps": 12,
+       "coeff": 1,
+       "bw": 0
+      },
+      {
+       "weight": 15,
+       "reps": 15,
+       "coeff": 1,
+       "bw": 0
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "programs": [
+  {
+   "id": "p1",
+   "name": "Верх",
+   "exercises": []
+  },
+  {
+   "id": "p2",
+   "name": "Низ",
+   "exercises": []
+  }
+ ],
+ "goals": [
+  {
+   "id": "g1",
+   "title": "Тренировок в месяц",
+   "type": "workouts_month",
+   "target": 12,
+   "start": 0,
+   "current": 0,
+   "unit": "шт"
+  }
+ ],
+ "exercises": [
+  {
+   "id": "ex_20",
+   "name": "Армейский жим",
+   "muscle": "Плечи",
+   "type": "weight",
+   "coeff": 1
+  },
+  {
+   "id": "ex_14",
+   "name": "Бабочка",
+   "muscle": "Грудь",
+   "type": "weight",
+   "coeff": 0.8
+  },
+  {
+   "id": "ex_5",
+   "name": "Вертикальная тяга (средний)",
+   "muscle": "Спина",
+   "type": "weight",
+   "coeff": 1
+  },
+  {
+   "id": "ex_4",
+   "name": "Вертикальная тяга (узкий)",
+   "muscle": "Спина",
+   "type": "weight",
+   "coeff": 1
+  },
+  {
+   "id": "ex_6",
+   "name": "Вертикальная тяга (широкий)",
+   "muscle": "Спина",
+   "type": "weight",
+   "coeff": 1
+  },
+  {
+   "id": "ex_9",
+   "name": "Вертикальная тяга в хаммере",
+   "muscle": "Спина",
+   "type": "weight",
+   "coeff": 0.85
+  },
+  {
+   "id": "ex_7",
+   "name": "Гиперэкстензия",
+   "muscle": "Спина",
+   "type": "weight",
+   "coeff": 1
+  },
+  {
+   "id": "ex_2",
+   "name": "Горизонтальная тяга (средний)",
+   "muscle": "Спина",
+   "type": "weight",
+   "coeff": 1
+  },
+  {
+   "id": "ex_1",
+   "name": "Горизонтальная тяга (узкий)",
+   "muscle": "Спина",
+   "type": "weight",
+   "coeff": 1
+  },
+  {
+   "id": "ex_3",
+   "name": "Горизонтальная тяга (широкий)",
+   "muscle": "Спина",
+   "type": "weight",
+   "coeff": 1
+  },
+  {
+   "id": "ex_10",
+   "name": "Горизонтальная тяга в хаммере",
+   "muscle": "Спина",
+   "type": "weight",
+   "coeff": 0.85
+  },
+  {
+   "id": "ex_13",
+   "name": "Жим гантелей лежа",
+   "muscle": "Грудь",
+   "type": "weight",
+   "coeff": 2
+  },
+  {
+   "id": "ex_11",
+   "name": "Жим гантелей на наклонной скамье 30°",
+   "muscle": "Грудь",
+   "type": "weight",
+   "coeff": 2
+  },
+  {
+   "id": "ex_38",
+   "name": "Жим гантелей на наклонной скамье 80°",
+   "muscle": "Грудь",
+   "type": "weight",
+   "coeff": 2
+  },
+  {
+   "id": "ex_19",
+   "name": "Жим гантелей сидя над головой",
+   "muscle": "Плечи",
+   "type": "weight",
+   "coeff": 2
+  },
+  {
+   "id": "ex_21",
+   "name": "Жим над головой в тренажере",
+   "muscle": "Плечи",
+   "type": "weight",
+   "coeff": 0.85
+  },
+  {
+   "id": "ex_32",
+   "name": "Жим ногами",
+   "muscle": "Ноги",
+   "type": "weight",
+   "coeff": 0.7
+  },
+  {
+   "id": "ex_12",
+   "name": "Жим штанги лежа",
+   "muscle": "Грудь",
+   "type": "weight",
+   "coeff": 1
+  },
+  {
+   "id": "ex_17",
+   "name": "Махи в стороны в блоке",
+   "muscle": "Плечи",
+   "type": "weight",
+   "coeff": 0.85
+  },
+  {
+   "id": "ex_16",
+   "name": "Махи гантелями в стороны",
+   "muscle": "Плечи",
+   "type": "weight",
+   "coeff": 2
+  },
+  {
+   "id": "ex_37",
+   "name": "Махи перед собой",
+   "muscle": "Плечи",
+   "type": "weight",
+   "coeff": 1
+  },
+  {
+   "id": "ex_18",
+   "name": "Обратная бабочка",
+   "muscle": "Плечи",
+   "type": "weight",
+   "coeff": 0.8
+  },
+  {
+   "id": "ex_41",
+   "name": "Планка",
+   "muscle": "Пресс",
+   "type": "time",
+   "coeff": 1
+  },
+  {
+   "id": "ex_0",
+   "name": "Подтягивания",
+   "muscle": "Спина",
+   "type": "bodyweight",
+   "coeff": 1
+  },
+  {
+   "id": "ex_36",
+   "name": "Подъем на носки",
+   "muscle": "Ноги",
+   "type": "weight",
+   "coeff": 0.85
+  },
+  {
+   "id": "ex_31",
+   "name": "Присед в гакке",
+   "muscle": "Ноги",
+   "type": "weight",
+   "coeff": 0.75
+  },
+  {
+   "id": "ex_15",
+   "name": "Разводка гантелей",
+   "muscle": "Грудь",
+   "type": "weight",
+   "coeff": 2
+  },
+  {
+   "id": "ex_27",
+   "name": "Разгибания в блоке",
+   "muscle": "Трицепс",
+   "type": "weight",
+   "coeff": 0.85
+  },
+  {
+   "id": "ex_28",
+   "name": "Разгибания из-за головы",
+   "muscle": "Трицепс",
+   "type": "weight",
+   "coeff": 1
+  },
+  {
+   "id": "ex_35",
+   "name": "Разгибания ног сидя",
+   "muscle": "Ноги",
+   "type": "weight",
+   "coeff": 0.85
+  },
+  {
+   "id": "ex_24",
+   "name": "Сгибания на скамье Скотта",
+   "muscle": "Бицепс",
+   "type": "weight",
+   "coeff": 1
+  },
+  {
+   "id": "ex_33",
+   "name": "Сгибания ног лежа",
+   "muscle": "Ноги",
+   "type": "weight",
+   "coeff": 0.85
+  },
+  {
+   "id": "ex_34",
+   "name": "Сгибания ног сидя",
+   "muscle": "Ноги",
+   "type": "weight",
+   "coeff": 0.85
+  },
+  {
+   "id": "ex_22",
+   "name": "Сгибания с гантелями дроп-сет",
+   "muscle": "Бицепс",
+   "type": "weight",
+   "coeff": 2
+  },
+  {
+   "id": "ex_23",
+   "name": "Сгибания с гантелями на наклонной скамье 60°",
+   "muscle": "Бицепс",
+   "type": "weight",
+   "coeff": 2
+  },
+  {
+   "id": "ex_40",
+   "name": "Сгибания с EZ грифом",
+   "muscle": "Бицепс",
+   "type": "weight",
+   "coeff": 1
+  },
+  {
+   "id": "ex_39",
+   "name": "Сгибания с EZ грифом обратным хватом",
+   "muscle": "Бицепс",
+   "type": "weight",
+   "coeff": 1
+  },
+  {
+   "id": "ex_26",
+   "name": "Сгибания с W грифом",
+   "muscle": "Бицепс",
+   "type": "weight",
+   "coeff": 1
+  },
+  {
+   "id": "ex_25",
+   "name": "Сгибания со штангой обратным хватом",
+   "muscle": "Бицепс",
+   "type": "weight",
+   "coeff": 1
+  },
+  {
+   "id": "ex_29",
+   "name": "Скручивания кисти со штангой (сидя)",
+   "muscle": "Предплечье",
+   "type": "weight",
+   "coeff": 1
+  },
+  {
+   "id": "ex_30",
+   "name": "Скручивания кисти со штангой (стоя)",
+   "muscle": "Предплечье",
+   "type": "weight",
+   "coeff": 1
+  },
+  {
+   "id": "ex_8",
+   "name": "Шраги с гантелями",
+   "muscle": "Спина",
+   "type": "weight",
+   "coeff": 2
+  },
+  {
+   "id": "ex_imp42",
+   "name": "Вертикальный жим в тренажере",
+   "muscle": "Плечи",
+   "type": "weight",
+   "coeff": 0.85
+  }
+ ],
+ "libVersion": 3,
+ "settings": {
+  "theme": "dark"
+ },
+ "lastExport": 1797942912766
+}
